@@ -22,7 +22,7 @@ const Hero = () => {
                         Full Stack Developer
                     </h2>
                     <p className='text-lg text-gray-300 mb-8'>
-                        Full Stack Developer with over 4 years of experience building modern web, driven by new challenges and continuous learning.
+                        Full Stack Developer with over 5 years of experience building modern web, driven by new challenges and continuous learning.
                     </p>
                     <div className='flex space-x-4'>
                         <a href='#skills' className='px-6 py-3 bg-purple rounded-lg font-medium hover:bg-purple-700 transition'>

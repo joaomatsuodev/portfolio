@@ -1,6 +1,6 @@
 import { FaLightbulb, FaPaintBrush, FaCode, FaReact, FaServer, FaMobileAlt, FaTools, FaNodeJs, FaStripe, FaVuejs, FaFire, FaDatabase, FaCloud, FaRobot, FaLanguage, FaSchool, FaGraduationCap, FaUserGraduate } from 'react-icons/fa';
 
-import profileImgJoaoVictorProfile from '../assets/joao_victor_profile.jpeg';
+import profileImgJoaoVictorProfile from '../assets/joao_victor_profile_main_logo.jpeg';
 import profileImgJoaoVictor from '../assets/joao_victor.webp';
 import projectImg1 from '../assets/project1.avif';
 import projectImg2 from '../assets/project2.avif';
